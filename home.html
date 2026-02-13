@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For Last Time</title>
+
+<style>
+  body {
+    background-color: plum;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    font-family: "Lucida Sans", Geneva, Verdana, sans-serif;
+  }
+
+  h1 {
+    color: red;
+  }
+
+  .gif img {
+    height: 180px;
+    border-radius: 50%;
+    margin: 20px 0;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 15px;
+  }
+
+  button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  #yes {
+    background-color: green;
+    color: white;
+  }
+
+  #no {
+    background-color: red;
+    color: white;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>For last time</h1>
+
+<div class="gif">
+  <img src="https://i.pinimg.com/originals/f3/5d/33/f35d33a6290e7d94b24347643cd39efa.gif">
+</div>
+
+<div class="buttons">
+  <button id="yes">Yes</button>
+  <button id="no">No</button>
+</div>
+
+<script>
+  const noButton = document.querySelector("#no");
+  const yesButton = document.querySelector("#yes");
+
+  const messages = [
+    "Are you sure?",
+    "Really sure? 😢",
+    "Please reconsider!",
+    "Don't hurt me 💔",
+    "Look at me! 🥺",
+    "Say yes, pretty please!",
+    "Last chance!"
+  ];
+
+  let messageIndex = 0;
+
+  noButton.addEventListener("click", () => {
+    noButton.textContent = messages[messageIndex];
+    messageIndex = (messageIndex + 1) % messages.length;
+
+    // Increase Yes button size
+    let currentSize = parseFloat(
+      window.getComputedStyle(yesButton).fontSize
+    );
+    yesButton.style.fontSize = currentSize * 1.2 + "px";
+  });
+
+  yesButton.addEventListener("click", () => {
+    window.location.href = "yes_page.html";
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love Propose</title>
+    <style>
+      body {
+        background-color: plum;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        text-align: center;
+        font-family:
+          "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+      }
+
+      .text h1 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+      }
+
+      .gif img {
+        width: 60%;
+        max-width: 250px;
+        height: auto;
+        border-radius: 50%;
+        margin-bottom: 20px;
+      }
+
+      .button {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .button button {
+        padding: 10px 20px;
+        font-size: 1rem;
+        border: none;
+        cursor: pointer;
+        border-radius: 10px;
+        transition: transform 0.2s;
+      }
+
+      .button button:hover {
+        transform: scale(1.1);
+      }
+
+      #yes {
+        background-color: green;
+        color: white;
+      }
+
+      #No {
+        background-color: red;
+        color: white;
+      }
+
+      /* Responsive adjustments for smaller devices */
+      @media (max-width: 480px) {
+        .text h1 {
+          font-size: 1.5rem;
+        }
+
+        .gif img {
+          width: 80%;
+          max-width: 200px;
+        }
+
+        .button button {
+          min-width: 200px;
+          width: 100%;
+          padding: 10px 0;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="text">
+      <h1>Do you love me?</h1>
+    </div>
+    <div class="gif">
+      <img
+        src="https://gifsec.com/wp-content/uploads/2022/09/i-love-you-gif-1.gif"
+        alt="Love GIF"
+      />
+    </div>
+    <div class="button">
+      <a href="yes_page.html"><button id="yes">Yes</button></a>
+      <a href="no.html"><button id="No">NO</button></a>
+    </div>
+  </body>
+</html>
